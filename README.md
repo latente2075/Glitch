@@ -4,7 +4,7 @@ A real-time **glitch art / databending** tool for photographs. Load an image, dr
 
 Glitch Lab treats your image the way an audio editor treats a waveform: the picture is converted to a raw BMP, its header is set aside, and "audio effects" (echo, reverb, bitcrushing, tremolo, clipping…) are applied directly to the stream of pixel bytes. The original header is then put back, so the file stays valid and decodes into a broken, beautiful mess.
 
-<!-- TODO: add a screenshot, e.g. docs/screenshot.jpg, and a before/after pair -->
+![glitch_art](glitch_art.png)
 
 ## Features
 
@@ -107,4 +107,4 @@ Because the header is never touched, any decoder accepts the file, whatever has 
 
 ## License
 
-TODO: choose a license (MIT?) and add a `LICENSE` file.
+CC0 1.0 Universal
